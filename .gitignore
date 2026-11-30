@@ -4,6 +4,8 @@
 .superpowers/
 .DS_Store
 node_modules/
+mcp_config.json
+.env
 inspo
 triage/
 

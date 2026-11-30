@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "github-mcp-server": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/servers/github-mcp-app/dist/proxy.js"
+      ],
+      "env": {
+        "GITHUB_TOKEN": "${GITHUB_TOKEN}"
+      }
+    }
+  }
+}
